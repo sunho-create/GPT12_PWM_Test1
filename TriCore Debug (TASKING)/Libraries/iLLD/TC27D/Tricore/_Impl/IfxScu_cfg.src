@@ -1,0 +1,46 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc17800a --dep-file=Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc27xd -D__CPU_TC27XD__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc27xd -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1 -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Configurations -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Platform -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Sfr -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Sfr\\\\TC27D -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Infra\\\\Sfr\\\\TC27D\\\\_Reg -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Service -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Service\\\\CpuGeneric -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Cpu -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Cpu\\\\CStart -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Cpu\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Cpu\\\\Trap -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Gpt12 -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Gpt12\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Gtm -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Gtm\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Mtu -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Mtu\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Port -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Port\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Scu -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Scu\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Src -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\Src\\\\Std -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\_Impl -ID:\\\\Project\\\\Aurix-TC275\\\\GPT12_PWM_Test1\\\\Libraries\\\\iLLD\\\\TC27D\\\\Tricore\\\\_PinMap -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.src ../Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.c'
+
+	
+$TC16X
+	
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L3:
+	.word	232
+	.half	3
+	.word	.L4
+	.byte	4
+.L2:
+	.byte	1
+	.byte	'../Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Project\\Aurix-TC275\\GPT12_PWM_Test1\\TriCore Debug (TASKING)\\',0,12,1
+	.word	.L5
+	.byte	2,1,3
+	.word	210
+	.byte	4
+	.byte	'__codeptr',0,1,1,1
+	.word	212
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L4:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,21,0,54,15,0,0,3,15,0,73,19,0,0,4,22,0,3,8,58,15,59,15
+	.byte	57,15,73,19,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L5:
+	.word	.L7-.L6
+.L6:
+	.half	3
+	.word	.L9-.L8
+.L8:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Libraries/iLLD/TC27D/Tricore/_Impl/IfxScu_cfg.c',0,0,0,0,0
+.L9:
+.L7:
+	; Module end
